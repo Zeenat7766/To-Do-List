@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Libertinus+Serif+Display&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Libertinus Serif Display", system-ui;
+    letter-spacing: -0.2px;
+}
+
+
+.todo-list-container {
+    width: 110%;
+    height: 120;
+    background-color: #f5effc;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 7rem;
+    position: static;
+    top: 12px;
+    gap: 3px;
+}
+
+.list-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    /*the dividing line*/
+    padding: 1rem 1rem 1rem 0.5rem;
+    /* space above and below content*/
+    gap: 0.5rem;
+    overflow-y: auto;
+    column-gap: 2rem;
+}
+
+.words-container {
+    width: 60%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    /*the dividing line*/
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+    /* space above and below content*/
+    gap: 0.5rem;
+    overflow-y: auto;
+    column-gap: 2rem;
+}
+
+.words-container {
+    padding-top: 4rem;
+}
+
+.todo-list-word-container {
+    font-size: large;
+    font-style: inherit;
+    font-weight: 500;
+}
+
+.ordered-list-container {
+    padding-left: 2rem;
+    padding-right: 4rem;
+    font-size: medium;
+    font-style: inherit;
+    font-weight: 200;
+}
+
+.To-do-list-image-container {
+    width: 100%;
+    height: auto;
+    gap: 25rem;
+    padding-left: 12rem;
+}
+
+.To-do-list-image-container img {
+    width: 90%;
+    height: auto;
+    display: flex;
+    background-color: black;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.buttonpad-container button {
+    background-color: black;
+    color: #f5effc;
+    border-radius: 10px 10px 10px 10px;
+    font-weight: 300;
+    font-size: medium;
+    gap: 1rem;
+}
